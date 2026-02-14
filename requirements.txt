@@ -1,0 +1,18 @@
+streamlit==1.37.1
+streamlit-webrtc==0.47.7
+opencv-python==4.9.0.80
+numpy==1.26.4
+# MediaPipe Tasks API (used for Pose Landmarker)
+mediapipe==0.10.14
+protobuf>=4.25.3,<5.0.0
+av==12.3.0
+pandas==2.3.3
+scipy==1.13.1
+
+# emotion (pick ONE approach)
+torch
+torchvision
+
+# optional embeddings
+insightface
+onnxruntime
